@@ -1,5 +1,6 @@
-# Quran Translation Distribution Standards Draft
+# Content of QuranDataExchange standards and definitions
 
 This is an attempt to develop the standards for the distribution of translation of Quran meanings.
 
-- [**Language coding**](/quranacademy/QuranDataExchange/wiki/Language-coding)
+- [**Translation distribution standards**](quranacademy/QuranDataExchange/wiki/Translation-distribution-standards)
+- [**Quran meta data**](quranacademy/QuranDataExchange/wiki/Quran-meta-data)
