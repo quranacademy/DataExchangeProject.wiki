@@ -12,14 +12,14 @@ The Quran is divided into surahs (chapters) and further divided into ayat (verse
 | SuraNameAlternative     | Alternative names for surah                                                        | No   | Mother of the Quran |
 
 **3.2 Ayah** ****
-**Āyah** (/ˈɑːjə/; Arabic: آية‎; plural: **āyāt** آيات) means "evidence" "sign"or "Miracle". In the context of Islam's principal scripture, the Quran, *ayah* is used to mean "verse", i.e. each statement or paragraph marked by a number. The [Unicode](https://en.wikipedia.org/wiki/Unicode) symbol for a Quran verse, U+06DD, is: ۝. [3]
+**Āyah** (/ˈɑːjə/; Arabic: آية‎; plural: **āyāt** آيات) means "evidence", "sign" or "miracle". In the context of Islam's principal scripture, the Quran, *ayah* is used to mean "verse", i.e. each statement or paragraph marked by a number. The [Unicode](https://en.wikipedia.org/wiki/Unicode) symbol for a Quran verse, U+06DD, is: ۝. [3]
 
 | **Field**  | **Description**                                                 |
 | ---------- | --------------------------------------------------------------- |
 | AyahNumber | The number of ayah in surah from min. value 1 to max. value 286 |
 
 **3.3 Juz (part)**
-A **juzʼ** (Arabic: جُزْءْ ญุซ‎, plural أَجْزَاءْ *ajzāʼ*, literally meaning "part") is one of thirty parts of varying lengths into which the Quran is sometimes divided. A *juz* is further divided into two *ahzab* (groups), and each *hizb* (group) is in turn subdivided into four quarters, making eight quarters per *juz*, called *maqra*.
+A **juzʼ** (Arabic: جُزْءْ, plural أَجْزَاءْ *ajzāʼ*, literally meaning "part") is one of thirty parts of varying lengths into which the Quran is sometimes divided. A *juz* is further divided into two *ahzab* (groups), and each *hizb* (group) is in turn subdivided into four quarters, making eight quarters per *juz*, called *maqra*.
 
 **3.4 Hizb (group)**
 A *hizb* is a part of the Quran which is half the length of a *Juz*. Each *hizb* is made up of four quarters, known as *rub*. There are 60 *hizb* in the Quran
