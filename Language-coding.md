@@ -1,0 +1,6 @@
+The [Language code schemes](https://en.wikipedia.org/wiki/Language_code) should be used in order to define the language code. Language code schemes attempt to classify the complex world of human languages, dialects, and variants. Most schemes make some compromises between being general and being complete enough to support specific dialects. An extension of ISO 639‑2 to cover all known, living or dead, spoken or written languages in 7,589 entries. See: [List of ISO 639-3 codes](https://en.wikipedia.org/wiki/List_of_ISO_639-3_codes)
+
+| **Field**              | **Description**                       | **Required** | **Example**                                                    |
+| ---------------------- | ------------------------------------- | ---------- | -------------------------------------------------------------- |
+| **LanguageId**    | Language id according to ISO 639-3 standard (preffered) if not available then according to ISO 639-3 | Yes   | ru             |
+| **LanguageName**  | Language name in English language   | Yes   |   Russian |                                                           |
