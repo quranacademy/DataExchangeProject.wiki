@@ -7,4 +7,4 @@ This is an attempt to develop the standards for the distribution of translation 
 - [**Author information**](/quranacademy/QuranDataExchange/wiki/Author-information)
 - [**Revision information**](/quranacademy/QuranDataExchange/wiki/Revision-information)
 - [**Publishing information**](/quranacademy/QuranDataExchange/wiki/Publishing-information)
-- [**Licensing information**](/quranacademy/QuranDataExchange/wiki/Licensinginformation)
+- [**Licensing information**](/quranacademy/QuranDataExchange/wiki/Licensing-information)
