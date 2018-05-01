@@ -5,8 +5,8 @@
 ## D 
 ## E 
 ## F 
-[falaq.ru](http://falaq.ru/)
-[furqan.co](https://furqan.co/)
+- [falaq.ru](http://falaq.ru/)
+- [furqan.co](https://furqan.co/)
 ## G 
 ## H 
 ## I 
@@ -14,17 +14,17 @@
 ## K 
 ## L 
 ## M
-[Al-Muqri](https://muqri.com/) 
+- [Al-Muqri](https://muqri.com/) 
 ## N 
 ## O 
 ## P 
 ## Q 
-[Quran Academy](https://quranacademy.org)
+- [Quran Academy](https://quranacademy.org)
 ## R 
 ## S 
-[sunnah.one](https://sunnah.one/)
+- [sunnah.one](https://sunnah.one/)
 ## T
-[tawk.in](https://takw.in/) 
+- [tawk.in](https://takw.in/) 
 ## U 
 ## V 
 ## W 
