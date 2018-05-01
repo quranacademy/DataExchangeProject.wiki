@@ -11,7 +11,7 @@
 ### J 
 ### K 
 ### L 
-### 
+### M
 - [Muhammad Imangazaliev](https://github.com/Imangazaliev) - **Quran Academy** @quranacademy.org
 - [Mustafa Jibaly](https://github.com/mustafa0x) - **AlQuran.Foundation** @furqan.co, muqri.com
 ### N
