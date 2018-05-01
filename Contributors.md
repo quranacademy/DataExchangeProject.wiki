@@ -12,10 +12,10 @@
 ### K 
 ### L 
 ### 
-- [Muhamad Imangazaliyev](https://github.com/Imangazaliev) - Quran Academy @quranacademy.org
-- [Mustafa Jibaly](https://github.com/mustafa0x) - furqan.co, muqri.com
+- [Muhamad Imangazaliyev](https://github.com/Imangazaliev) - **Quran Academy** @quranacademy.org
+- [Mustafa Jibaly](https://github.com/mustafa0x) - **AlQuran.Foundation** furqan.co, muqri.com
 ### N
-- [Nail Huseynli](https://www.linkedin.com/in/quranacademy/) - Quran Academy @quranacademy.org
+- [Nail Huseynli](https://www.linkedin.com/in/quranacademy/) - **Quran Academy** @quranacademy.org
 ### O 
 ### P 
 ### Q 
