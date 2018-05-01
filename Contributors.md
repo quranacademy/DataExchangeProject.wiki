@@ -1,19 +1,29 @@
-0-1
-A 
-B 
-C 
-D 
-E 
-F 
-G 
-H 
-I 
-J 
-K 
-L 
-M 
-N 
-O 
-P 
-Q 
-R S T U V W X Y Z
+### 0-1
+### A 
+### B 
+### C 
+### D 
+### E 
+### F 
+### G 
+### H 
+### I 
+### J 
+### K 
+### L 
+### M
+- [Mustafa Jibaly - furqan.co, muqri.com](https://github.com/mustafa0x) 
+### N
+- [Nail Huseynli - Quran Academy](https://www.linkedin.com/in/quranacademy/) 
+### O 
+### P 
+### Q 
+### R 
+### S 
+### T 
+### U 
+### V 
+### W 
+### X 
+### Y 
+### Z
