@@ -12,9 +12,9 @@
 ### K 
 ### L 
 ### M
-- [Mustafa Jibaly - furqan.co, muqri.com](https://github.com/mustafa0x) 
+- [Mustafa Jibaly](https://github.com/mustafa0x) - furqan.co, muqri.com
 ### N
-- [Nail Huseynli - Quran Academy](https://www.linkedin.com/in/quranacademy/) 
+- [Nail Huseynli](https://www.linkedin.com/in/quranacademy/) - Quran Academy (quranacademy.org)
 ### O 
 ### P 
 ### Q 
