@@ -2,5 +2,5 @@ The [Language code schemes](https://en.wikipedia.org/wiki/Language_code) should 
 
 | **Field**              | **Description**                       | **Required** | **Example**                                                    |
 | ---------------------- | ------------------------------------- | ---------- | -------------------------------------------------------------- |
-| **LanguageId**    | Language id according to ISO 639-3 standard (preffered) if not available then according to ISO 639-3 | Yes   | ru             |
+| **LanguageId**    | Language id according to ISO 639-1 standard (preffered) if not available then according to ISO 639-3 | Yes   | ru             |
 | **LanguageName**  | Language name in English language   | Yes   |   Russian |                                                           |
