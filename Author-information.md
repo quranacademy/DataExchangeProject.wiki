@@ -2,5 +2,7 @@
 | ----------------- | ---------------------------------------- | ---------- | ------------- |
 | **AuthorName**       | Author’s name in original language       | Yes   | Эльмир Кулиев |
 |**AuthorNameEnglish** | Author’s name in English language        | Yes   | Elmir Kuliev  |
-| **AuthorNameOther**   | Author’s name in other languages         | No   |               |
-| **AuthorContactInfo** | Author’s contact info email, address etc | No   |               |
+| **AuthorEmail**   | Author’s email         | Yes   |               |
+| **AuthorInfo** | Information about the Author in original language | No   |               |
+| **AuthorInfoEnglish** | Information about the Author in english | Yes   |               |
+
