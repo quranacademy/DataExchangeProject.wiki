@@ -6,7 +6,9 @@
 # TODO
 
 - [ ] Ayat, word by word standard description
-- [ ] Delimiter for csv-files
-- [ ] 'Merge' symbol for word by word translation
+- [x] Delimiter for csv-files
+> Actually any delimiter can be used because a text containing the delimiter can be putted into double quotes, i.e. like `a,b,"some,text,with,comma"`. See more [here](https://en.wikipedia.org/wiki/Comma-separated_values#Basic_rules). But it is better to use Tab, since it's the less probable to appear in a text and hence less confusing.
+- [x] 'Merge' symbol for word by word translation
+> For sequence of words sharing one translation, first word(s) in the sequence must have `+` as a translation. This symbol (`+`) indicates that translation of the word is merged with the next word. `+` is chosen by analogy with http://corpus.quran.com data. The common translation must be written in the last word in the sequence. That is because it is easier to handle programmatically, rather than conversely: first word with translation and the others with `+`. 
 - [ ] footnotes coding and symbol
 - [ ] Metadata for mushafs
