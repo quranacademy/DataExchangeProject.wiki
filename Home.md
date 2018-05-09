@@ -11,5 +11,5 @@
 - [x] 'Merge' symbol for word by word translation
 > For sequence of words sharing one translation, first word(s) in the sequence must have `+` as a translation. This symbol (`+`) indicates that translation of the word is merged with the next word. `+` is chosen by analogy with http://corpus.quran.com data. The common translation must be written in the last word in the sequence. That is because it is easier to handle programmatically, rather than conversely: first word with translation and the others with `+`. 
 - [ ] footnotes coding and symbol
-> For footnotes, one popular format is double brackets E.g. [[<FOOTNOTETEXT>]], or we can use what markdown uses ^[footnote]
+> For footnotes, one popular format is double brackets E.g. [[ <FOOTNOTETEXT> ]], or we can use what markdown uses ^[footnote]
 - [ ] Metadata for mushafs
