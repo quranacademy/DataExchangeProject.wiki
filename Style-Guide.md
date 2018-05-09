@@ -1,4 +1,4 @@
-The following issues should be resolved when processing a translation.
+Translations should abide to the following. Note that there are specific styles to be adhered in each language.
 
 ## Punctuation
 - The language's punctuation should be used. For example, some Farsi translations incorrectly use the Latin comma.
