@@ -69,7 +69,9 @@ For the convenience of people who wish to read the Qur'an in a week the text may
 ----------
 
 [1] Dukes, Kais. ["RE: Number of Unique Words in the Quran"](http://www.mail-archive.com/comp-quran@comp.leeds.ac.uk/msg00223.html). *www.mail-archive.com*. Retrieved 29 October2012.
+
 [2] Jaffer, Abbas (2009). *An introduction to Qurʼanic sciences = ʻUlūm al-Qurʼan*. ICAS Press. p. 16. [ISBN](https://en.wikipedia.org/wiki/International_Standard_Book_Number) [9781904063308](https://en.wikipedia.org/wiki/Special:BookSources/9781904063308).
-[3]A (scanned) example of the Unicode *ayah* character is on page 3 of this [Proposal for additional Unicode characters](http://www.evertype.com/standards/iso10646/pdf/09419-encode-koranic.pdf).
+
+[3] A (scanned) example of the Unicode *ayah* character is on page 3 of this [Proposal for additional Unicode characters](http://www.evertype.com/standards/iso10646/pdf/09419-encode-koranic.pdf).
+
 [4] Islam Question and Answer: Verses in the Qur’aan where we should perform Sujood al-Tilaawah https://islamqa.info/en/5126
-[5]
