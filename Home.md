@@ -14,3 +14,5 @@
 - [ ] footnotes coding and symbol
 > For footnotes, one popular format is double brackets E.g. [[ <FOOTNOTETEXT> ]], or we can use what markdown uses ^[footnote]
 - [ ] Metadata for mushafs
+- [ ] Riwayah, since some translations will likely be based on a riwayah other than Hafs (e.g. the Berber translation is likely based on Warsh or Qaloon). If this is not set then Hafs is assumed.
+- [ ] Suwar, an array of the translated surah names, since each translation usually has its own translation of them.
